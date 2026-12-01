@@ -1,6 +1,6 @@
 # Changelog
 
-## Unreleased
+## 0.3.1 (2026-12-01)
 
 - **pytest 9.2 compatibility:** fixed `--lf`/`--ff` reruns of failed verdict
   items and `pytest-xdist` `--dist loadgroup` grouping under pytest 9.2's
