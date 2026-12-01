@@ -3,8 +3,8 @@
 project = "pytest-probability"
 author = "Hao Xu"
 copyright = "2026, Hao Xu"
-release = "0.3.0"
-version = "0.3.0"
+release = "0.3.1"
+version = "0.3.1"
 
 extensions = [
     "myst_parser",
